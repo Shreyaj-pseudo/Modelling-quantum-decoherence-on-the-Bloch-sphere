@@ -12,11 +12,11 @@ $$
 
 where:
 
-- $ T_1 $ is the longitudinal (energy relaxation) time  
-- $ T_2 $ is the transverse (dephasing) time  
-- $ \omega_0 $ is the driving frequency  
-- $ \Delta $ is the detuning  
-- $ \mathbf{c} $ enforces relaxation toward equilibrium
+-$ T_1 $ is the longitudinal (energy relaxation) time  
+-$ T_2 $ is the transverse (dephasing) time  
+-$ \omega_0 $ is the driving frequency  
+-$ \Delta $ is the detuning  
+-$ \mathbf{c} $ enforces relaxation toward equilibrium
 
 
 ## Code Structure (Top to Bottom)
