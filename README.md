@@ -1,17 +1,9 @@
-# Bloch Equation Simulation and Figure Generation
+The Bloch equations describe the evolution of the Bloch vector
 
-This repository contains a single Python script that **simulates the Bloch equations** for a driven two-level quantum system and **generates all figures used in the report**. The script numerically integrates the Bloch ODEs, computes steady states and eigenvalues, and visualizes the system’s dynamics under different physical parameters.
-
-The code is fully self-contained: running the script will automatically generate all figures and perform a numerical convergence check.
-
----
-
-## Overview of the Code
-
-The Bloch equations describe the evolution of the Bloch vector  
 \[
 \mathbf{r}(t) = (u(t), v(t), w(t))^T
 \]
+
 under relaxation, dephasing, and coherent driving. In this implementation, the equations are written in affine matrix form:
 
 \[
@@ -19,13 +11,13 @@ under relaxation, dephasing, and coherent driving. In this implementation, the e
 \]
 
 where:
-- \(T_1\) is the longitudinal (energy relaxation) time  
-- \(T_2\) is the transverse (dephasing) time  
-- \(\omega_0\) is the driving frequency  
-- \(\Delta\) is the detuning  
-- \(\mathbf{c}\) enforces relaxation toward equilibrium  
 
----
+- \( T_1 \) is the longitudinal (energy relaxation) time  
+- \( T_2 \) is the transverse (dephasing) time  
+- \( \omega_0 \) is the driving frequency  
+- \( \Delta \) is the detuning  
+- \( \mathbf{c} \) enforces relaxation toward equilibrium
+
 
 ## Code Structure (Top to Bottom)
 
